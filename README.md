@@ -44,6 +44,7 @@ Reusable Github workflow
 | --- | --- |
 | 2024/12/29 | Python `3.11.11`, `3.12.8`, `3.13.1`で`flake8`テストするように変更しました。Linux/Unix向けのStable Releasesのバージョンに合わせています。 |
 | 2024/12/31 | `flake8`と`pytest`を実行するための[`.github\workflows\re_flake8_pytest.yml`](.github\workflows\re_flake8_pytest.yml)を追加しました。 |
+| 2026/12/26 | Pythonの版を`3.11`, `3.12`, `3.13`のようにマイナー版までの指定に変更しました。`3.13.1`のような細かい版の指定は、GitHub Actionsの実行環境（Ubuntu 26.04）に無い版になって失敗したためです。各マイナー版の最新のパッチ版が使われます。あわせて、このリポジトリ自身のテスト（`call_flake8.yml`）が同じコミットのワークフローを使うようにしました。 |
 
 ## Reference
 - [ワークフローの再利用 - GitHub Docs](https://docs.github.com/ja/actions/using-workflows/reusing-workflows)
